@@ -50,10 +50,10 @@ python clean_temp.py
 Para generar el ejecutable:
 pyinstaller --onefile --windowed --name "CleanTemp" clean_temp.py
 
-📄 Licencia
+## 📄 Licencia
 Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más información.
 
-👤 Autor  
+## 👤 Autor  
 **Infoductiva**  
 🐙 GitHub: [`@infoductiva`](https://github.com/infoductiva)  
 📺 YouTube: [`@INFODUCTIVA2`](https://www.youtube.com/INFODUCTIVA2)  
