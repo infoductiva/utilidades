@@ -4,8 +4,8 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](#)
 [![Linux](https://img.shields.io/badge/Linux-Compatible-FCC624?logo=linux&logoColor=black)](#)
-[![Releases](https://img.shields.io/github/v/release/TU_USUARIO/TU_REPO?label=última%20release&color=brightgreen)](https://github.com/TU_USUARIO/TU_REPO/releases)
-[![Stars](https://img.shields.io/github/stars/TU_USUARIO/TU_REPO?style=social)](https://github.com/TU_USUARIO/TU_REPO/stargazers)
+[![Releases](https://img.shields.io/github/v/release/infoductiva/utilidades?label=última%20release&color=brightgreen)](https://github.com/infoductiva/utilidades/releases)
+[![Stars](https://img.shields.io/github/stars/infoductiva/utilidades?style=social)](https://github.com/infoductiva/utilidades/stargazers)
 
 Colección personal de utilidades y scripts para **Windows 10/11** y **Linux**, con interfaces modernas, ejecutables listos para usar y código abierto para que puedas modificarlos.
 
@@ -17,7 +17,7 @@ Colección personal de utilidades y scripts para **Windows 10/11** y **Linux**, 
 
 | Utilidad | Descripción | Descarga |
 |---|---|---|
-| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/TU_USUARIO/TU_REPO/releases/latest) |
+| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/latest) |
 
 ### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
 
@@ -40,8 +40,8 @@ Colección personal de utilidades y scripts para **Windows 10/11** y **Linux**, 
 
 Cada utilidad tiene su propio README con instrucciones específicas. Como referencia general:
 
-git clone https://github.com/TU_USUARIO/TU_REPO.git
-cd TU_REPO/utiles-windows/clean-temp
+git clone https://github.com/infoductiva/utilidades.git
+cd utilidades/utiles-windows/clean-temp
 pip install -r requirements.txt
 python clean_temp.py
 
