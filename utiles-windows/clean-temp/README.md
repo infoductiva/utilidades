@@ -79,7 +79,10 @@ clean-temp/
 **Archivos en uso:** algunos archivos temporales están bloqueados por programas en ejecución y no se pueden borrar. Es el comportamiento esperado y seguro.
 
 ## 📄 Licencia
-MIT. Consulta [LICENSE].(LICENSE).
+Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más información.
 
-## 👤 Autor
-Infoductiva — @infoductiva
+## 👤 Autor  
+**Infoductiva**  
+🐙 GitHub: [`@infoductiva`](https://github.com/infoductiva)  
+📺 YouTube: [`@INFODUCTIVA2`](https://www.youtube.com/INFODUCTIVA2)  
+TT TikTok: [`@infoductiva`](https://www.tiktok.com/@infoductiva)  
