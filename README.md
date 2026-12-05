@@ -7,7 +7,7 @@
 [![Releases](https://img.shields.io/github/v/release/infoductiva/utilidades?label=última%20release&color=brightgreen)](https://github.com/infoductiva/utilidades/releases)
 [![Stars](https://img.shields.io/github/stars/infoductiva/utilidades?style=social)](https://github.com/infoductiva/utilidades/stargazers)
 
-Colección personal de utilidades y scripts para **Windows 10/11** y **Linux**, con interfaces modernas, ejecutables listos para usar y código abierto para que puedas modificarlos.
+Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Linux**, con interfaces modernas, ejecutables listos para usar y código abierto para que puedas aprender y modificarlos.
 
 ---
 
