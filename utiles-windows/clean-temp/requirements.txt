@@ -1,0 +1,13 @@
+# ============================================================
+# CleanTemp v1.0.0 — Dependencias
+# Instalar con:  pip install -r requirements.txt
+# ============================================================
+
+# --- Dependencias de ejecución (obligatorias) ---
+customtkinter>=5.2.0
+pillow>=10.0.0
+
+# --- Dependencia de compilación (opcional) ---
+# Solo necesaria si quieres generar el .exe tú mismo:
+#   pip install pyinstaller
+# pyinstaller>=6.0.0
