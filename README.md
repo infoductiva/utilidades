@@ -1,2 +1,60 @@
-# utilidades
-Utilidades creadas por el canal Infoductiva para sus suscriptores.
+# 🧰 Mis Utilidades
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](#)
+[![Linux](https://img.shields.io/badge/Linux-Compatible-FCC624?logo=linux&logoColor=black)](#)
+[![Releases](https://img.shields.io/github/v/release/TU_USUARIO/TU_REPO?label=última%20release&color=brightgreen)](https://github.com/TU_USUARIO/TU_REPO/releases)
+[![Stars](https://img.shields.io/github/stars/TU_USUARIO/TU_REPO?style=social)](https://github.com/TU_USUARIO/TU_REPO/stargazers)
+
+Colección personal de utilidades y scripts para **Windows 10/11** y **Linux**, con interfaces modernas, ejecutables listos para usar y código abierto para que puedas modificarlos.
+
+---
+
+## 📦 Utilidades disponibles
+
+### 🪟 Windows 10/11 → [`utiles-windows/`](./utiles-windows/)
+
+| Utilidad | Descripción | Descarga |
+|---|---|---|
+| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/TU_USUARIO/TU_REPO/releases/latest) |
+
+### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
+
+> 🚧 En construcción. ¡Pronto habrá más utilidades!
+
+---
+
+## 🚀 Cómo descargar un ejecutable
+
+1. Ve a la pestaña **[Releases](../../releases)** del repositorio.
+2. Busca la herramienta que quieras (por ejemplo, `clean-temp-v1.0.0`).
+3. Descarga el `.zip` de la plataforma correspondiente (`Windows` o `Linux`).
+4. Descomprime y ejecuta.
+
+> ⚠️ **Aviso Windows SmartScreen**: los `.exe` no están firmados digitalmente. Si Windows muestra un aviso al abrirlos, pulsa **"Más información → Ejecutar de todas formas"**. Todo el código es de código abierto, puedes revisarlo antes de ejecutarlo.
+
+---
+
+## 🛠️ Compilar desde el código fuente
+
+Cada utilidad tiene su propio README con instrucciones específicas. Como referencia general:
+
+git clone https://github.com/TU_USUARIO/TU_REPO.git
+cd TU_REPO/utiles-windows/clean-temp
+pip install -r requirements.txt
+python clean_temp.py
+
+Para generar el ejecutable:
+pyinstaller --onefile --windowed --name "CleanTemp" clean_temp.py
+
+📄 Licencia
+Distribuido bajo licencia MIT. Consulta LICENSE para más información.
+
+👤 Autor
+Infoductiva
+🐙 GitHub: @infoductiva
+📺 YouTube: @INFODUCTIVA2
+🐦 TikTok: @infoductiva
+
+⭐ Si te resultan útiles, ¡déjale una estrella al repo!
