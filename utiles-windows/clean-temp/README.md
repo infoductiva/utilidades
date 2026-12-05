@@ -65,21 +65,21 @@ pyinstaller --onefile --windowed --name "CleanTemp" --clean clean_temp.py
 El ejecutable queda en dist/CleanTemp.exe.
 
 ## 📁 Estructura del proyecto
-clean-temp/
-├── clean_temp.py         # Código fuente principal
-├── requirements.txt      # Dependencias
-├── README.md             # Este archivo
-├── LICENSE               # Licencia MIT
-└── screenshots/
-    ├── gui.png           # Captura de la interfaz
-    └── demo.gif          # Demo animada (opcional)
+clean-temp/  
+├── clean_temp.py         # Código fuente principal  
+├── requirements.txt      # Dependencias  
+├── README.md             # Este archivo  
+├── LICENSE               # Licencia MIT  
+└── screenshots/  
+    ├── gui.png           # Captura de la interfaz  
+    └── demo.gif          # Demo animada (opcional)  
 
 ## 🐛 Problemas conocidos
 **Python 3.14:** customtkinter aún no soporta oficialmente Python 3.14. Si tienes problemas, usa **Python 3.11 o 3.12** para compilar el ejecutable.
 **Archivos en uso:** algunos archivos temporales están bloqueados por programas en ejecución y no se pueden borrar. Es el comportamiento esperado y seguro.
 
 ## 📄 Licencia
-MIT. Consulta LICENSE.
+MIT. Consulta [LICENSE].(LICENSE).
 
 ## 👤 Autor
 Infoductiva — @infoductiva
