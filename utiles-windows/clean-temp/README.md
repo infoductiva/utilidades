@@ -1,6 +1,6 @@
 # 🧹 CleanTemp
 
-[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)](https://github.com/TU_USUARIO/TU_REPO/releases/tag/clean-temp-v1.0.0)
+[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![CustomTkinter](https://img.shields.io/badge/CustomTkinter-5.2%2B-1f6feb)](https://github.com/TomSchimansky/CustomTkinter)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)](#)
@@ -28,7 +28,7 @@ Limpiador de **archivos temporales del usuario** para Windows 10/11 con interfaz
 
 ### Opción 1: Ejecutable (.exe) — recomendado para usuarios finales
 
-1. Ve a la [última release](https://github.com/TU_USUARIO/TU_REPO/releases/tag/clean-temp-v1.0.0).
+1. Ve a la [última release](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0).
 2. Descarga `CleanTemp-v1.0.0-Windows.zip`.
 3. Descomprime en cualquier carpeta.
 4. Doble clic en `CleanTemp.exe`.
