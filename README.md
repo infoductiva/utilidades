@@ -8,6 +8,7 @@
 [![Stars](https://img.shields.io/github/stars/infoductiva/utilidades?style=social)](https://github.com/infoductiva/utilidades/stargazers)
 
 Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Linux**, con interfaces modernas, ejecutables listos para usar y código abierto para que puedas aprender y modificarlos.
+**Muy recomendable:** Ver los vídeos relacionados con cada utilidad. Están disponibles en el canal de YouTube @INFODUCTIVA2.
 
 ---
 
@@ -55,6 +56,6 @@ Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más informaci
 Infoductiva
 🐙 GitHub: @infoductiva
 📺 YouTube: @INFODUCTIVA2
-🐦 TikTok: @infoductiva
+TT TikTok: @infoductiva
 
 ⭐ Si te resultan útiles, ¡déjale una estrella al repo!
