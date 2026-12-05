@@ -79,7 +79,7 @@ clean-temp/
 **Archivos en uso:** algunos archivos temporales están bloqueados por programas en ejecución y no se pueden borrar. Es el comportamiento esperado y seguro.
 
 ## 📄 Licencia
-Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más información.
+Distribuido bajo licencia MIT. Consulta [`LICENSE`](../../LICENSE) para más información.
 
 ## 👤 Autor  
 **Infoductiva**  
