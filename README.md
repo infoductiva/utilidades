@@ -53,10 +53,10 @@ pyinstaller --onefile --windowed --name "CleanTemp" clean_temp.py
 📄 Licencia
 Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más información.
 
-👤 Autor
-Infoductiva
-🐙 GitHub: @infoductiva
-📺 YouTube: @INFODUCTIVA2
-TT TikTok: @infoductiva
+👤 Autor  
+**Infoductiva**  
+🐙 GitHub: @infoductiva  
+📺 YouTube: @INFODUCTIVA2  
+TT TikTok: @infoductiva  
 
 ⭐ Si te resultan útiles, ¡déjale una estrella al repo!
