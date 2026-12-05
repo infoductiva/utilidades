@@ -37,7 +37,7 @@ Limpiador de **archivos temporales del usuario** para Windows 10/11 con interfaz
 
 ### Opción 2: Desde el código fuente
 
-git clone https://github.com/TU_USUARIO/TU_REPO.git
+git clone https://github.com/infoductiva/utilidades.git
 cd TU_REPO/utiles-windows/clean-temp
 pip install -r requirements.txt
 python clean_temp.py
