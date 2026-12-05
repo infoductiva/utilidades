@@ -49,7 +49,7 @@ Para generar el ejecutable:
 pyinstaller --onefile --windowed --name "CleanTemp" clean_temp.py
 
 📄 Licencia
-Distribuido bajo licencia MIT. Consulta LICENSE para más información.
+Distribuido bajo licencia MIT. Consulta [`LICENSE`](.LICENSE) para más información.
 
 👤 Autor
 Infoductiva
