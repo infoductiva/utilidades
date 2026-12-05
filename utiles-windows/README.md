@@ -11,7 +11,7 @@ Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11*
 
 | # | Utilidad | Descripción | Versión | Descarga |
 |---|---|---|---|---|
-| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/TU_USUARIO/TU_REPO/releases/tag/clean-temp-v1.0.0) |
+| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |
 
 ---
 
