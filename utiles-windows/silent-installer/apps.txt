@@ -1,0 +1,9 @@
+# Lista de aplicaciones a instalar mediante winget.
+# Un ID por línea. Los comentarios con # se ignoran.
+
+Google.Chrome
+Microsoft.VisualStudioCode
+Git.Git
+VideoLAN.VLC
+7zip.7zip
+Microsoft.PowerToys
