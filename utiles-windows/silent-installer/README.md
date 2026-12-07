@@ -49,6 +49,14 @@ Instalador masivo de aplicaciones para Windows usando **winget**. Lee una lista 
 
 ---
 
+## 🐛 Notas técnicas (para curiosos)
+
+- **¿Dónde se guarda `apps.txt`?** Junto al `.exe` o al `.py`, nunca en `%TEMP%`. PyInstaller con `--onefile` extrae el código a una carpeta temporal, por eso usamos `sys.executable` cuando `sys.frozen` es `True`.
+- **¿Por qué la exportación es indeterminada?** `winget export` no reporta progreso granular. Se usa `progress_bar.start()` (modo indeterminado) mientras dura.
+- **¿Por qué el botón se deshabilita durante la exportación?** Para evitar ejecuciones concurrentes que colisionen escribiendo el mismo `apps.txt`.
+
+---
+
 ## 📄 Licencia
 
 MIT. Consulta [LICENSE](../../LICENSE).
