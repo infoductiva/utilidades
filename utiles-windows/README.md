@@ -36,4 +36,4 @@ Pulsa **"Más información → Ejecutar de todas formas"**. Es normal y esperado
 
 ## 🤝 Contribuir
 
-Cada utilidad tiene su propio README con detalles técnicos. Si encuentras un bug o tienes una idea, abre un [issue](../../issues).
+Cada utilidad tiene su propio README con detalles técnicos. Si encuentras un bug o tienes una idea, abre un [issue](../../../issues).
