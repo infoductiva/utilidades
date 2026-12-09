@@ -80,7 +80,8 @@ Estado	Flag aplicado	Comportamiento
 ✅ Marcada	(sin flag)	Si ya está instalada, intenta actualizarla a la última versión disponible.  
 En ambos modos, si la app ya está en el estado deseado, se cuenta como éxito, no como fallo.  
 
-## 💡 Recomendación: mantén la casilla desmarcada en equipos de producción o cuando quieras preservar versiones concretas. Márcala cuando quieras "poner al día" un PC de una sola pasada.
+## 💡 Recomendación:  
+mantén la casilla desmarcada en equipos de producción o cuando quieras preservar versiones concretas. Márcala cuando quieras "poner al día" un PC de una sola pasada.
 
 ## 🧠 Cómo funciona (resumen técnico)
 Comando de instalación por app  
