@@ -19,8 +19,8 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 | Utilidad | Descripción | Descarga |
 |---|---|---|
-| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/latest) |
-| [**SilentInstaller**](./utiles-windows/silent-installer/) | Instalador y Actualizador masivo con winget. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/latest) |
+| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |
+| [**SilentInstaller**](./utiles-windows/silent-installer/) | Instalador y Actualizador masivo con winget. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |
 
 ### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
 
