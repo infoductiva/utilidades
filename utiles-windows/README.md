@@ -12,7 +12,7 @@ Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11*
 | # | Utilidad | Descripción | Versión | Descarga |
 |---|---|---|---|---|
 | 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |
-| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |
+| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |
 
 ---
 
