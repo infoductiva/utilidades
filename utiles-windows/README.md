@@ -3,7 +3,7 @@
 [![Windows 10](https://img.shields.io/badge/Windows-10-0078D6?logo=windows&logoColor=white)](#)
 [![Windows 11](https://img.shields.io/badge/Windows-11-00A4EF?logo=windows11&logoColor=white)](#)
 
-Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11**. Todos incluyen ejecutable `.exe` en la sección de [Releases](../../releases).
+Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11**. Todos incluyen ejecutable `.exe` en la sección de [Releases](../releases).
 
 ---
 
