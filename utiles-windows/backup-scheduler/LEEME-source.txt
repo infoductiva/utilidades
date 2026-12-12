@@ -1,0 +1,106 @@
+============================================================
+  Backup Scheduler v1.0.0 - Código fuente
+  (Con comentarios didácticos para aprender Python)
+============================================================
+
+Este paquete contiene el código fuente completo del
+programa de copias de seguridad Backup Scheduler, escrito
+en Python 3.10+ con CustomTkinter. Los comentarios del
+archivo "backup_scheduler.py" explican cada decisión
+técnica, incluyendo conceptos clave como:
+
+  - Patrón de DOS PASADAS (enumerar → copiar) para mostrar
+    progreso real.
+  - Diferencia entre shutil.copy y shutil.copy2.
+  - Carpetas con marca de tiempo para no sobrescribir.
+  - Logs estructurados en JSON (parseables por otras
+    herramientas).
+  - Cancelación cooperativa entre archivos.
+  - Validación de rutas para evitar bucles infinitos.
+  - Persistencia de configuración con JSON.
+  - Threading y actualización segura de Tkinter.
+
+
+ARCHIVOS INCLUIDOS
+------------------
+  backup_scheduler.py  -> Código principal (comentado)
+  requirements.txt     -> Dependencias
+  README.md            -> Documentación completa
+  LEEME.txt            -> Este archivo
+  LICENSE              -> Licencia MIT
+  screenshots/         -> Capturas de pantalla
+
+
+CÓMO EJECUTARLO
+---------------
+1. Asegúrate de tener Python 3.10 o superior:
+     python --version
+
+2. Instala las dependencias:
+     pip install -r requirements.txt
+
+3. Ejecuta:
+     python backup_scheduler.py
+
+
+CÓMO COMPILAR EL .EXE
+---------------------
+1. Instala PyInstaller:
+     pip install pyinstaller
+
+2. Genera el ejecutable:
+     pyinstaller --onefile --windowed
+                 --name "BackupScheduler"
+                 --clean backup_scheduler.py
+
+3. Encontrarás el .exe en "dist/".
+
+4. IMPORTANTE: gracias al helper "get_base_dir()",
+   config.json y logs/ se crean junto al .exe (no en
+   la carpeta temporal de PyInstaller).
+
+
+ESTRUCTURA DEL CÓDIGO (por bloques)
+------------------------------------
+  BLOQUE 1  -> Configuración de CustomTkinter.
+  BLOQUE 2  -> Helper get_base_dir() (fix PyInstaller).
+  BLOQUE 3  -> Helpers format_bytes / format_time.
+  BLOQUE 4  -> Construcción de la interfaz.
+  BLOQUE 5  -> Selectores de carpeta (filedialog).
+  BLOQUE 6  -> Persistencia con config.json.
+  BLOQUE 7  -> Validación de rutas y lanzamiento del hilo.
+  BLOQUE 8  -> Primera pasada: enumerar archivos.
+  BLOQUE 9  -> Hilo principal de copia.
+  BLOQUE 10 -> Manejo de errores por archivo.
+  BLOQUE 11 -> Escritura del log JSON.
+  BLOQUE 12 -> Actualización segura de la GUI.
+  BLOQUE 13 -> Finalización y resumen.
+
+
+IDEAS PARA MODIFICARLO
+----------------------
+- Añadir programación automática con Windows Task Scheduler
+  (usar subprocess con schtasks).
+- Copia incremental: comparar os.path.getmtime() antes de
+  copiar y saltarse archivos sin cambios.
+- Exclusiones con patrones fnmatch (*.tmp, .git/, node_modules/).
+- Compresión del backup a .zip con zipfile o py7zr.
+- Verificación post-copia: re-contar archivos en destino.
+- Enviar notificación al móvil con ntfy o similar.
+- Historial visual con la lista de logs y opción de abrirlos.
+
+
+LICENCIA
+--------
+MIT. Consulta LICENSE.
+
+
+MÁS INFORMACIÓN
+---------------
+GitHub:  https://github.com/infoductiva/utilidades
+Release: https://github.com/infoductiva/utilidades/releases
+YouTube: [LINK YOUTUBE]
+
+============================================================
+Gracias por interesarte por el código.
+============================================================
