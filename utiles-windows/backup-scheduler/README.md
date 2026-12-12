@@ -139,7 +139,7 @@ backup-scheduler/
 ---
 
 ## 📄 Licencia
-MIT. Consulta LICENSE.
+MIT. Consulta [LICENSE](.LICENSE).
 
 ---
 
