@@ -144,4 +144,4 @@ MIT. Consulta [LICENSE](LICENSE).
 ---
 
 ## 👤 Autor
-Infoductiva — @infoductiva · [YouTube]([LINK YOUTUBE])
+Infoductiva — @infoductiva · [YouTube](https://www.youtube.com/INFODUCTIVA2)
