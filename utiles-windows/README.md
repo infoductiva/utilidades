@@ -9,12 +9,12 @@ Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11*
 
 ## 📋 Índice
 
-| # | Utilidad | Descripción | Versión | Descarga |
-|---|---|---|---|---|
-| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |
-| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |
-| 3 | [**Backup Scheduler**](./backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON por operación. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) |
-| 4 | [**WiFi Password Exporter**](./wifi-password-exporter/) | Extrae contraseñas Wi-Fi guardadas y las exporta a CSV/JSON. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) |
+| # | Utilidad | Descripción | Versión | Descarga |  |
+|---|---|---|---|---|---|
+| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |  |
+| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |  |
+| 3 | [**Backup Scheduler**](./backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON por operación. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) |  |
+| 4 | [**WiFi Password Exporter**](./wifi-password-exporter/) | Extrae contraseñas Wi-Fi guardadas y las exporta a CSV/JSON. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) |  |
 
 ---
 
