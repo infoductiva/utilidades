@@ -15,7 +15,7 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 ## 📦 Utilidades disponibles
 
-### 🪟 Windows 10/11 → [`utiles-windows/`](./utiles-windows/)
+### 🧰 Windows 10/11 → [`utiles-windows/`](./utiles-windows/)
 
 | Utilidad | Descripción | Descarga | Tutorial |
 |---|---|---|---|
