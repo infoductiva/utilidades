@@ -22,7 +22,7 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 | [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) | [📱](https://youtube.com/shorts/i27ytnD4GCg?feature=share) [💻](https://youtu.be/jvvbucbKwow) |
 | [**SilentInstaller**](./utiles-windows/silent-installer/) | Instalador y Actualizador masivo con winget. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) | [📱](https://youtube.com/shorts/tf6-C5dt1T0?feature=share) [💻](https://youtu.be/MthLeaZpp1A) |
 | [**Backup Scheduler**](./utiles-windows/backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) | [📱](https://youtube.com/shorts/lNEm5x4WPxs?feature=share) [💻](https://youtu.be/1FleG7IkEDU) |
-| [**WiFi Password Exporter**](./utiles-windows/wifi-password-exporter/) | Extrae y exporta contraseñas Wi-Fi guardadas. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) | [📱]() [💻]() |
+| [**WiFi Password Exporter**](./utiles-windows/wifi-password-exporter/) | Extrae y exporta contraseñas Wi-Fi guardadas. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) | 📱 💻 |
 
 ### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
 
