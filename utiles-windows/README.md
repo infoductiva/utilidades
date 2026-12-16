@@ -9,12 +9,12 @@ Utilidades y scripts diseñados específicamente para **Windows 10 y Windows 11*
 
 ## 📋 Índice
 
-| # | Utilidad | Descripción | Versión | Descarga |  |
+| # | Utilidad | Descripción | Versión | Descarga | Tutorial |
 |---|---|---|---|---|---|
-| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |  |
-| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |  |
-| 3 | [**Backup Scheduler**](./backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON por operación. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) |  |
-| 4 | [**WiFi Password Exporter**](./wifi-password-exporter/) | Extrae contraseñas Wi-Fi guardadas y las exporta a CSV/JSON. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) |  |
+| 1 | [**CleanTemp**](./clean-temp/) | Limpiador de archivos temporales con interfaz gráfica moderna. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) | [📱](https://youtube.com/shorts/i27ytnD4GCg?feature=share) [💻](https://youtu.be/jvvbucbKwow) |
+| 2 | [**Silent Installer**](./utiles-windows/silent-installer/) | Instalador masivo con winget desde `apps.txt`. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) | [📱](https://youtube.com/shorts/tf6-C5dt1T0?feature=share) [💻](https://youtu.be/MthLeaZpp1A) |
+| 3 | [**Backup Scheduler**](./backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON por operación. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) | [📱](https://youtube.com/shorts/lNEm5x4WPxs?feature=share) [💻](https://youtu.be/1FleG7IkEDU) |
+| 4 | [**WiFi Password Exporter**](./wifi-password-exporter/) | Extrae contraseñas Wi-Fi guardadas y las exporta a CSV/JSON. | `v1.0.0` | [⬇️ Descargar](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) | 📱 💻 |
 
 ---
 
