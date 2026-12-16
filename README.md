@@ -17,12 +17,12 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 ### 🪟 Windows 10/11 → [`utiles-windows/`](./utiles-windows/)
 
-| Utilidad | Descripción | Descarga |
-|---|---|---|
-| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |
-| [**SilentInstaller**](./utiles-windows/silent-installer/) | Instalador y Actualizador masivo con winget. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |
-| [**Backup Scheduler**](./utiles-windows/backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) |
-| [**WiFi Password Exporter**](./utiles-windows/wifi-password-exporter/) | Extrae y exporta contraseñas Wi-Fi guardadas. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) |
+| Utilidad | Descripción | Descarga | Tutorial |
+|---|---|---|---|
+| [**CleanTemp**](./utiles-windows/clean-temp/) | Limpiador de archivos temporales con GUI, barra de progreso y cálculo de espacio liberado. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/clean-temp-v1.0.0) |  |
+| [**SilentInstaller**](./utiles-windows/silent-installer/) | Instalador y Actualizador masivo con winget. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/silent-installer-v1.0.0) |  |
+| [**Backup Scheduler**](./utiles-windows/backup-scheduler/) | Copia de seguridad con marca de tiempo y log JSON. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/backup-scheduler-v1.0.0) |  |
+| [**WiFi Password Exporter**](./utiles-windows/wifi-password-exporter/) | Extrae y exporta contraseñas Wi-Fi guardadas. | [⬇️ .exe](https://github.com/infoductiva/utilidades/releases/tag/wifi-password-exporter-v1.0.0) |  |
 
 ### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
 
