@@ -1,4 +1,4 @@
-# 🪟 Útiles Windows 10/11
+# 🧰 Útiles Windows 10/11
 
 [![Windows 10](https://img.shields.io/badge/Windows-10-0078D6?logo=windows&logoColor=white)](#)
 [![Windows 11](https://img.shields.io/badge/Windows-11-00A4EF?logo=windows11&logoColor=white)](#)
