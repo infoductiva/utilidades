@@ -26,18 +26,26 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 ### 🐧 Linux → [`utiles-linux/`](./utiles-linux/)
 
-> 🚧 En construcción. ¡Pronto habrá más utilidades!
+| Utilidad | Descripción | Descarga | Tutorial |
+|---|---|---|---|
+| [**Cleanup GUI**](./utiles-linux/cleanup_gui/) | Limpieza gráfica del sistema: logs antiguos, archivos temporales y caché de APT. Barra de progreso, tiempos y selector de tema claro/oscuro. | [⬇️ binario](https://github.com/infoductiva/utilidades/releases/tag/cleanup-gui-v1.0.0) | ⏳ Próximamente |
 
 ---
 
 ## 🚀 Cómo descargar un ejecutable
 
 1. Ve a la pestaña **[Releases](../../releases)** del repositorio.
-2. Busca la herramienta que quieras (por ejemplo, `clean-temp-v1.0.0`).
-3. Descarga el `.zip` de la plataforma correspondiente (`Windows` o `Linux`).
-4. Descomprime y ejecuta.
+2. Busca la herramienta que quieras (por ejemplo, `clean-temp-v1.0.0` o `cleanup-gui-v1.0.0`).
+3. Descarga el archivo de la plataforma correspondiente (`Windows` o `Linux`).
+4. Descomprime (si aplica) y ejecuta.
 
 > ⚠️ **Aviso Windows SmartScreen**: los `.exe` no están firmados digitalmente. Si Windows muestra un aviso al abrirlos, pulsa **"Más información → Ejecutar de todas formas"**. Todo el código es de código abierto, puedes revisarlo antes de ejecutarlo.
+
+> ⚠️ **Aviso Linux (Cleanup GUI)**: al necesitar permisos para borrar archivos en `/var/log` y `/var/cache/apt`, debe ejecutarse con `sudo`. Recomendado:
+> ```bash
+> xhost +SI:localuser:root
+> sudo -E ./cleanup_gui
+> ```
 
 ---
 
@@ -45,13 +53,21 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 Cada utilidad tiene su propio README con instrucciones específicas. Como referencia general:
 
+```bash
 git clone https://github.com/infoductiva/utilidades.git
 cd utilidades/utiles-windows/clean-temp
 pip install -r requirements.txt
 python clean_temp.py
+```
 
 Para generar el ejecutable:
+```bash
 pyinstaller --onefile --windowed --name "CleanTemp" clean_temp.py
+```
+
+Para las utilidades Linux, consulta el README.md de cada una (por ejemplo, ['utiles-linux/cleanup_gui/README.md'](utiles-linux/cleanup_gui/README.md)).
+
+---
 
 ## 📄 Licencia
 Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más información.
@@ -63,3 +79,6 @@ Distribuido bajo licencia MIT. Consulta [`LICENSE`](LICENSE) para más informaci
 TT TikTok: [`@infoductiva`](https://www.tiktok.com/@infoductiva)  
 
 ⭐ Si te resultan útiles, ¡déjale una estrella al repo!
+
+---
+
