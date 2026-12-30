@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # 🧹 Cleanup GUI
 
 Herramienta gráfica para **limpiar logs antiguos, archivos temporales y la caché de APT** en sistemas Linux basados en Debian/Ubuntu (Linux Mint, Ubuntu, Debian...).
@@ -96,8 +95,8 @@ build.sh            Script que genera el ejecutable con PyInstaller.
 ## 👤 Autor
 **infoductiva**
 
-- GitHub: @infoductiva
-- Repositorio: utilidades
+- GitHub: [`@infoductiva`](https://github.com/infoductiva)
+- Repositorio: [`utilidades`](../../)
 
 ---
 
