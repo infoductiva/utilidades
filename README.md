@@ -28,7 +28,7 @@ Colección **Infoductiva** de utilidades y scripts para **Windows 10/11** y **Li
 
 | Utilidad | Descripción | Descarga | Tutorial |
 |---|---|---|---|
-| [**Cleanup GUI**](./utiles-linux/cleanup_gui/) | Limpieza gráfica del sistema: logs antiguos, archivos temporales y caché de APT. Barra de progreso, tiempos y selector de tema claro/oscuro. | [⬇️ binario](https://github.com/infoductiva/utilidades/releases/tag/cleanup-gui-v1.0.0) | ⏳ Próximamente |
+| [**Cleanup GUI**](./utiles-linux/cleanup_gui/) | Limpieza gráfica del sistema: logs antiguos, archivos temporales y caché de APT. Barra de progreso, tiempos y selector de tema claro/oscuro. | [⬇️ binario](https://github.com/infoductiva/utilidades/releases/tag/cleanup-gui-v1.0.0) | [💻](https://youtu.be/HjLzh2uUjWo) |
 
 ---
 
