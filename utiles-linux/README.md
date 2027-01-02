@@ -10,7 +10,7 @@ Colección de scripts y herramientas para **administración de sistemas Linux**,
 
 | Utilidad | Descripción | Descarga | Tutorial |
 |---|---|---|---|
-| [**Cleanup GUI**](./cleanup_gui/) | Limpieza gráfica del sistema: logs antiguos, archivos temporales y caché de APT. Barra de progreso, tiempos y selector de tema claro/oscuro. | [⬇️ binario](https://github.com/infoductiva/utilidades/releases/tag/cleanup-gui-v1.0.0) | ⏳ Próximamente |
+| [**Cleanup GUI**](./cleanup_gui/) | Limpieza gráfica del sistema: logs antiguos, archivos temporales y caché de APT. Barra de progreso, tiempos y selector de tema claro/oscuro. | [⬇️ binario](https://github.com/infoductiva/utilidades/releases/tag/cleanup-gui-v1.0.0) | [💻](https://youtu.be/HjLzh2uUjWo) |
 
 ---
 
